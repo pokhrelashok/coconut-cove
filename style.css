@@ -1,0 +1,32 @@
+@font-face{font-family:Fredoka;src:url(Sign.ttf);font-display:swap}
+@font-face{font-family:Nunito;src:url(Letter.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fff8e8;color:#073e49;font:18px/1.58 Nunito,sans-serif}
+a{color:#00675f;text-underline-offset:4px}
+header,footer,main{width:min(1160px,90%);margin:auto}
+header,footer,nav,.mark,.hero,.gallery{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{padding:24px 0}
+nav a,.mark{font:20px Fredoka,sans-serif;text-decoration:none}
+.mark{gap:10px;font-size:26px;color:#063c51}
+.mark img{border-radius:35%;box-shadow:0 3px #063c51}
+.hero{background:#83efe0;background:linear-gradient(145deg,#abf3ea,#4cd4ca);border-radius:44px;overflow:hidden;position:relative;padding:50px 8%;min-height:645px}
+.hero section{width:52%}
+video{display:block;border-radius:36px;width:33%;box-shadow:0 14px 0 #073e49,0 30px 48px #06797070;border:7px solid #073e49;background:#073e49;aspect-ratio:9/16}
+h1,h2,h3{font:clamp(43px,6.2vw,84px)/.99 Fredoka,sans-serif;margin:18px 0;letter-spacing:-.025em}
+h1 span{color:#fff8d9;display:block;text-shadow:0 5px #073e49;-webkit-text-stroke:6px #073e49;paint-order:stroke fill}
+h2{font-size:clamp(31px,5vw,55px);margin-top:60px}
+h3{font-size:26px;margin:34px 0 6px}
+p{max-width:66ch}
+.hero p{font-size:21px}
+.tag{font:17px Fredoka,sans-serif;background:#ffdb61;padding:7px 16px;border-radius:40px;display:inline-block;transform:rotate(-2deg)}
+.cta{display:inline-block;color:white;background:#073e49;border-radius:36px;padding:14px 24px;text-decoration:none;font:19px Fredoka,sans-serif}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:28px auto}
+.gallery img{width:100%;border-radius:24px}
+article{width:min(720px,100%);margin:44px auto;padding-bottom:12px;overflow-wrap:anywhere}
+article h1{font-size:clamp(48px,6vw,68px)}
+article h2{font-size:29px;margin:36px 0 10px}
+article p{margin:8px 0 17px}
+footer{margin-top:64px;padding:30px 0 52px;border-top:2px solid #eadfc8;font-size:16px;flex-wrap:wrap}
+nav a:hover,.mark:hover{text-decoration:underline}
+@media(max-width:760px){header,nav{gap:14px}nav a{font-size:17px}.mark{font-size:19px}.mark img{width:36px;height:36px}.hero{padding:34px 6%;flex-direction:column;gap:35px;border-radius:28px}.hero section{width:100%}.hero p{font-size:18px}video{width:min(90%,315px);margin-bottom:20px}.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.gallery img{border-radius:14px}footer{gap:15px}h1{font-size:clamp(40px,11vw,66px)}}
+@media(max-width:380px){header{flex-wrap:wrap}header nav{margin-left:45px}}
